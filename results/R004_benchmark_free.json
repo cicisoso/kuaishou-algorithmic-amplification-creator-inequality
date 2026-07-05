@@ -1,0 +1,15 @@
+{
+ "ols_log_e_plus1": {
+  "beta": 1.2783287528821399,
+  "r2": 0.1351624773813851
+ },
+ "within_fe(tag,dur)": {
+  "beta": 1.4490455634337773,
+  "partial_r2": 0.13177168873330447
+ },
+ "ppml_fe": {
+  "beta_logq": 1.7239711514752156
+ },
+ "spearman_q_e": 0.36233891142249713,
+ "exposure_share_below_median_appeal": 0.24654643263560813
+}

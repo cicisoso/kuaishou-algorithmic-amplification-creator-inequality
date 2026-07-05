@@ -1,0 +1,24 @@
+{
+ "reliability": {
+  "click": {
+   "r_split_half_raw": 0.8058517682056945,
+   "r_spearman_brown": 0.8924893863314084,
+   "r_split_half_shrunk": 0.8058845793676235,
+   "videos": 7260
+  },
+  "long_view": {
+   "r_split_half_raw": 0.7786166131487546,
+   "r_spearman_brown": 0.8755305751590154,
+   "r_split_half_shrunk": 0.7792192097231061,
+   "videos": 7260
+  },
+  "like": {
+   "r_split_half_raw": 0.08613509656038651,
+   "r_spearman_brown": 0.1586084398398733,
+   "r_split_half_shrunk": 0.09208491662271956,
+   "videos": 7260
+  }
+ },
+ "gate_click_ge_0.5": true,
+ "action": "proceed with n>=50 sample"
+}

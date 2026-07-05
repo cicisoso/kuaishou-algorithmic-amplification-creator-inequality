@@ -1,0 +1,15 @@
+{
+ "videos_in_random_log": 7583,
+ "impressions_per_video": {
+  "mean": 156.4102597916392,
+  "cv": 0.19710698509102692,
+  "min": 1,
+  "p1": 3.0,
+  "p99": 194.0
+ },
+ "poisson_dispersion_index": 6.076720587453047,
+ "share_videos_below_50": 0.032836608202558355,
+ "user_impressions_gini_note": 0.4348830876035678,
+ "verdict": "PASS",
+ "note": "per-video q-hat unbiasedness needs random USER assignment per impression, not equal counts; count dispersion is informational. IPW fallback only if extreme."
+}

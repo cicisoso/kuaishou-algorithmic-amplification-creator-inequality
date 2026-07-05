@@ -1,0 +1,15 @@
+{
+ "criteria": {
+  "r2_below_0.25": true,
+  "AR10_ci_low_above_2": true,
+  "excess_share_above_0.40": true,
+  "oaxaca_unexplained_above_0.70": true
+ },
+ "verdict": "PASS",
+ "headline": {
+  "r2": 0.1351624773813851,
+  "AR10": 3.9803404819502157,
+  "excess_gini_share": 0.5994919836896888,
+  "oaxaca_unexplained": 0.8184462432986559
+ }
+}

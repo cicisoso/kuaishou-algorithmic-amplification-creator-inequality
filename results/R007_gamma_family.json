@@ -1,0 +1,29 @@
+{
+ "gamma=0.5": {
+  "AR10": 4.575,
+  "gini_actual": 0.749,
+  "gini_benchmark": 0.211,
+  "excess_diff": 0.538,
+  "excess_share": 0.718,
+  "beta": 1.278,
+  "r2": 0.135
+ },
+ "gamma=1.0": {
+  "AR10": 3.98,
+  "gini_actual": 0.749,
+  "gini_benchmark": 0.3,
+  "excess_diff": 0.449,
+  "excess_share": 0.599,
+  "beta": 1.278,
+  "r2": 0.135
+ },
+ "gamma=2.0": {
+  "AR10": 3.145,
+  "gini_actual": 0.749,
+  "gini_benchmark": 0.477,
+  "excess_diff": 0.271,
+  "excess_share": 0.363,
+  "beta": 1.278,
+  "r2": 0.135
+ }
+}

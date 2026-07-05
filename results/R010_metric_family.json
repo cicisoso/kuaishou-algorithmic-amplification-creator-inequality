@@ -1,0 +1,38 @@
+{
+ "click": {
+  "AR10": 3.98,
+  "gini_actual": 0.749,
+  "gini_benchmark": 0.3,
+  "excess_diff": 0.449,
+  "excess_share": 0.599,
+  "beta": 1.278,
+  "r2": 0.135
+ },
+ "long_view": {
+  "AR10": 3.474,
+  "gini_actual": 0.749,
+  "gini_benchmark": 0.367,
+  "excess_diff": 0.381,
+  "excess_share": 0.509,
+  "beta": 1.009,
+  "r2": 0.16
+ },
+ "like": {
+  "AR10": 5.017,
+  "gini_actual": 0.749,
+  "gini_benchmark": 0.197,
+  "excess_diff": 0.552,
+  "excess_share": 0.737,
+  "beta": 1.1,
+  "r2": 0.018
+ },
+ "composite": {
+  "AR10": 3.974,
+  "gini_actual": 0.749,
+  "gini_benchmark": 0.304,
+  "excess_diff": 0.445,
+  "excess_share": 0.594,
+  "beta": 0.987,
+  "r2": 0.129
+ }
+}

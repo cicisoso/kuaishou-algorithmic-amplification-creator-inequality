@@ -1,0 +1,31 @@
+{
+ "videos_analyzed": 7260,
+ "authors": 6251,
+ "videos_e_main_zero_retained": 860,
+ "videos_e_pre_zero": 43,
+ "share_e_main_zero": 0.1184573002754821,
+ "total_e_main_impressions": 289990,
+ "q_priors": {
+  "click": {
+   "pool_mean": 0.17618815319698622,
+   "prior_strength": 19.475549205923578,
+   "tau2": 0.007088742109443922
+  },
+  "long_view": {
+   "pool_mean": 0.08491464707606111,
+   "prior_strength": 22.731606448690385,
+   "tau2": 0.003274289498943598
+  },
+  "like": {
+   "pool_mean": 0.004802249992097347,
+   "prior_strength": 771.4975444068987,
+   "tau2": 6.186671299751601e-06
+  }
+ },
+ "n_random_stats": {
+  "mean": 161.22493112947657,
+  "median": 162.0,
+  "p5": 137.0,
+  "min": 50
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "e_main(same-period std log, PRIMARY)": {
+  "AR10": 3.98,
+  "gini_actual": 0.749,
+  "excess_diff": 0.449,
+  "excess_share": 0.599,
+  "beta": 1.278,
+  "r2": 0.135,
+  "oaxaca_unexplained_pooled": 0.818,
+  "zero_e_share": 0.118
+ },
+ "e_show(platform show_cnt)": {
+  "AR10": 3.258,
+  "gini_actual": 0.64,
+  "excess_diff": 0.34,
+  "excess_share": 0.531,
+  "beta": 0.95,
+  "r2": 0.141,
+  "oaxaca_unexplained_pooled": 0.803,
+  "zero_e_share": 0.0
+ },
+ "e_pre(pre-period std log)": {
+  "AR10": 3.543,
+  "gini_actual": 0.716,
+  "excess_diff": 0.416,
+  "excess_share": 0.581,
+  "beta": 1.28,
+  "r2": 0.156,
+  "oaxaca_unexplained_pooled": 0.762,
+  "zero_e_share": 0.006
+ }
+}

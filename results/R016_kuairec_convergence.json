@@ -1,0 +1,9 @@
+{
+ "videos": 3158,
+ "confound_check_corr_appeal_logdur": -0.909105046145815,
+ "within_duration_spearman_appealz_exposure": -0.061148882699004474,
+ "gem_share_duration_adjusted": 0.5050632911392405,
+ "gems_from_bottom_half_authors": 0.681704260651629,
+ "baseline_bottom_half_authors": 0.3454718176060798,
+ "reading": "convergent with KuaiRand: allocation ~orthogonal to fully-observed appeal; hidden quality concentrates among tail authors"
+}

@@ -1,0 +1,19 @@
+{
+ "files": [
+  "log_standard_4_22_to_5_08_1k.csv"
+ ],
+ "users_1k": 1000,
+ "pool_videos_covered_share": 0.3931129476584022,
+ "pool_impressions_in_1k": 10219,
+ "replication(same-period std log of 1K users)": {
+  "AR10": 4.127,
+  "gini_actual": 0.8,
+  "excess_diff": 0.5,
+  "excess_share": 0.625,
+  "beta": 0.504,
+  "r2": 0.1,
+  "oaxaca_unexplained_pooled": 0.87,
+  "zero_e_share": 0.607
+ },
+ "note": "direction check: independent user sample (1,000 users), Pure q-hat benchmark"
+}

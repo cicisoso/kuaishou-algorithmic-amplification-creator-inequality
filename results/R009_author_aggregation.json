@@ -1,0 +1,20 @@
+{
+ "portfolio_total(main)": {
+  "AR10": 3.98,
+  "gini_actual": 0.749,
+  "gini_benchmark": 0.3,
+  "excess_diff": 0.449,
+  "excess_share": 0.599,
+  "beta": 1.278,
+  "r2": 0.135
+ },
+ "author_mean(robust)": {
+  "AR10": 4.313,
+  "gini_actual": 0.749,
+  "gini_benchmark": 0.276,
+  "excess_diff": 0.472,
+  "excess_share": 0.631,
+  "beta": 1.278,
+  "r2": 0.135
+ }
+}

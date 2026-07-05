@@ -1,0 +1,24 @@
+{
+ "retain_log_e_plus1(main)": {
+  "AR10": 3.98,
+  "gini_actual": 0.749,
+  "gini_benchmark": 0.3,
+  "excess_diff": 0.449,
+  "excess_share": 0.599,
+  "beta": 1.278,
+  "r2": 0.135
+ },
+ "retain_ppml_beta_fe": 1.724,
+ "drop_zeros": {
+  "AR10": 3.801,
+  "gini_actual": 0.722,
+  "gini_benchmark": 0.289,
+  "excess_diff": 0.433,
+  "excess_share": 0.6,
+  "beta": 1.199,
+  "r2": 0.146,
+  "videos": 6400,
+  "dropped": 860
+ },
+ "reading": "dropping e=0 videos understates concentration iff its gini/AR are lower than retention"
+}
