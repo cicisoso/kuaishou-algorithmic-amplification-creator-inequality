@@ -41,6 +41,7 @@ python m2_welfare.py      # R012       negative-feedback (welfare-justification)
 python m3_policy.py       # R013       offline composition-effect policy frontier
 python m4_external.py     # R014-R015  exposure-measure triangulation + KuaiRand-1K replication
 python m4_kuairec.py      # R016       KuaiRec duration-adjusted convergence check
+python m5_revision.py     # R017-R019  temporal-split, heterogeneity, user-strata/portfolio robustness
 python make_figures.py    # Figs 1-4 (+ Table 1 data) -> ../paper/figures/
 ```
 
@@ -54,6 +55,7 @@ Every run is deterministic (single fixed seed 42, `numpy` RNG only). Each script
 | `R012_welfare_justification.json` | hate ratio 1.34× [1.10, 1.67] vs 82× exposure gap |
 | `R013_policy_frontier.json` | ε = 20% mix: Gini −15.5%, expected clicks −1.9% [1.4, 2.3] |
 | `R007`–`R011`, `R014`–`R016` | robustness, triangulation and convergence checks (Supplementary Tables S1–S8) |
+| `R017`–`R019` | temporal-split, category/duration heterogeneity, user-strata and portfolio robustness (revision) |
 
 `common.py` contains the shared estimators: beta-binomial empirical-Bayes shrinkage (method of moments), split-half reliability with Spearman–Brown correction, OLS / within-FE / Poisson-PML elasticities, excess-concentration ratio AR(k), excess Gini, creator-level Oaxaca–Blinder decomposition, exposure tiers with Wilson intervals, and the creator-cluster bootstrap.
 
