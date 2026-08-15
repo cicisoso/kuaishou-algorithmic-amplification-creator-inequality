@@ -1,0 +1,42 @@
+{
+ "design": "first half 22-29 Apr (8 days) vs second half 30 Apr-8 May (9 days); appeal re-estimated per half (min 25 random impressions per half), exposure = same-half standard-log impressions; main-sample videos only",
+ "half1": {
+  "n_videos": 7244,
+  "n_creators": 6238,
+  "AR10": 4.262,
+  "top10_share": 0.6082,
+  "bench10_share": 0.1427,
+  "gini_actual": 0.751,
+  "gini_benchmark": 0.2756,
+  "excess_gini_share": 0.633,
+  "AR10_ci95": [
+   4.08,
+   4.477
+  ],
+  "ols_elasticity": 1.143,
+  "ols_r2": 0.099,
+  "n_random_impressions": 337933,
+  "n_std_impressions": 140748
+ },
+ "half2": {
+  "n_videos": 7225,
+  "n_creators": 6223,
+  "AR10": 4.124,
+  "top10_share": 0.63,
+  "bench10_share": 0.1528,
+  "gini_actual": 0.7668,
+  "gini_benchmark": 0.2948,
+  "excess_gini_share": 0.6155,
+  "AR10_ci95": [
+   3.915,
+   4.325
+  ],
+  "ols_elasticity": 1.162,
+  "ols_r2": 0.1227,
+  "n_random_impressions": 848126,
+  "n_std_impressions": 154749
+ },
+ "n_videos_in_both_halves": 7209,
+ "appeal_cross_half_spearman": 0.7304,
+ "exposure_cross_half_spearman": 0.8434
+}

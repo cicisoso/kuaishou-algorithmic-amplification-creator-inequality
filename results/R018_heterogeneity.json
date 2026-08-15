@@ -1,0 +1,207 @@
+{
+ "design": "within-group audit statistics; groups = content categories (first tag, >=200 main-sample videos) and duration quintiles; gamma=1; exploratory heterogeneity, no per-cell bootstrap",
+ "by_category": [
+  {
+   "n_videos": 283,
+   "n_creators": 251,
+   "AR10": 4.616,
+   "top10_share": 0.5862,
+   "bench10_share": 0.127,
+   "gini_actual": 0.7302,
+   "gini_benchmark": 0.2808,
+   "excess_gini_share": 0.6155,
+   "tag": "2",
+   "ols_r2": 0.0607
+  },
+  {
+   "n_videos": 1332,
+   "n_creators": 1122,
+   "AR10": 4.553,
+   "top10_share": 0.6043,
+   "bench10_share": 0.1327,
+   "gini_actual": 0.7493,
+   "gini_benchmark": 0.2612,
+   "excess_gini_share": 0.6514,
+   "tag": "39",
+   "ols_r2": 0.0762
+  },
+  {
+   "n_videos": 407,
+   "n_creators": 378,
+   "AR10": 4.512,
+   "top10_share": 0.559,
+   "bench10_share": 0.1239,
+   "gini_actual": 0.7087,
+   "gini_benchmark": 0.2197,
+   "excess_gini_share": 0.6901,
+   "tag": "9",
+   "ols_r2": 0.1325
+  },
+  {
+   "n_videos": 239,
+   "n_creators": 220,
+   "AR10": 4.445,
+   "top10_share": 0.7083,
+   "bench10_share": 0.1593,
+   "gini_actual": 0.8072,
+   "gini_benchmark": 0.3035,
+   "excess_gini_share": 0.624,
+   "tag": "15",
+   "ols_r2": 0.2433
+  },
+  {
+   "n_videos": 650,
+   "n_creators": 571,
+   "AR10": 4.403,
+   "top10_share": 0.6171,
+   "bench10_share": 0.1402,
+   "gini_actual": 0.7477,
+   "gini_benchmark": 0.2817,
+   "excess_gini_share": 0.6232,
+   "tag": "20",
+   "ols_r2": 0.1285
+  },
+  {
+   "n_videos": 334,
+   "n_creators": 260,
+   "AR10": 4.376,
+   "top10_share": 0.608,
+   "bench10_share": 0.1389,
+   "gini_actual": 0.752,
+   "gini_benchmark": 0.3113,
+   "excess_gini_share": 0.5861,
+   "tag": "7",
+   "ols_r2": 0.246
+  },
+  {
+   "n_videos": 588,
+   "n_creators": 548,
+   "AR10": 4.209,
+   "top10_share": 0.5861,
+   "bench10_share": 0.1392,
+   "gini_actual": 0.7316,
+   "gini_benchmark": 0.211,
+   "excess_gini_share": 0.7116,
+   "tag": "12",
+   "ols_r2": 0.1522
+  },
+  {
+   "n_videos": 708,
+   "n_creators": 622,
+   "AR10": 4.197,
+   "top10_share": 0.574,
+   "bench10_share": 0.1368,
+   "gini_actual": 0.7237,
+   "gini_benchmark": 0.2423,
+   "excess_gini_share": 0.6652,
+   "tag": "3",
+   "ols_r2": 0.1374
+  },
+  {
+   "n_videos": 360,
+   "n_creators": 290,
+   "AR10": 3.903,
+   "top10_share": 0.561,
+   "bench10_share": 0.1437,
+   "gini_actual": 0.7217,
+   "gini_benchmark": 0.2896,
+   "excess_gini_share": 0.5986,
+   "tag": "6",
+   "ols_r2": 0.1291
+  },
+  {
+   "n_videos": 215,
+   "n_creators": 193,
+   "AR10": 3.576,
+   "top10_share": 0.5343,
+   "bench10_share": 0.1494,
+   "gini_actual": 0.7217,
+   "gini_benchmark": 0.2293,
+   "excess_gini_share": 0.6822,
+   "tag": "17",
+   "ols_r2": 0.216
+  },
+  {
+   "n_videos": 252,
+   "n_creators": 231,
+   "AR10": 3.491,
+   "top10_share": 0.5298,
+   "bench10_share": 0.1518,
+   "gini_actual": 0.7109,
+   "gini_benchmark": 0.2652,
+   "excess_gini_share": 0.6269,
+   "tag": "1",
+   "ols_r2": 0.2714
+  }
+ ],
+ "category_AR10_range": [
+  3.491,
+  4.616
+ ],
+ "by_duration_quintile": [
+  {
+   "n_videos": 1407,
+   "n_creators": 1250,
+   "AR10": 3.77,
+   "top10_share": 0.5931,
+   "bench10_share": 0.1573,
+   "gini_actual": 0.7426,
+   "gini_benchmark": 0.2848,
+   "excess_gini_share": 0.6165,
+   "duration_quintile": 1,
+   "median_duration_s": 14.6
+  },
+  {
+   "n_videos": 1407,
+   "n_creators": 1282,
+   "AR10": 4.449,
+   "top10_share": 0.6179,
+   "bench10_share": 0.1389,
+   "gini_actual": 0.7544,
+   "gini_benchmark": 0.2574,
+   "excess_gini_share": 0.6589,
+   "duration_quintile": 2,
+   "median_duration_s": 40.4
+  },
+  {
+   "n_videos": 1406,
+   "n_creators": 1291,
+   "AR10": 4.29,
+   "top10_share": 0.5773,
+   "bench10_share": 0.1346,
+   "gini_actual": 0.7321,
+   "gini_benchmark": 0.2722,
+   "excess_gini_share": 0.6282,
+   "duration_quintile": 3,
+   "median_duration_s": 80.2
+  },
+  {
+   "n_videos": 1407,
+   "n_creators": 1291,
+   "AR10": 4.1,
+   "top10_share": 0.5941,
+   "bench10_share": 0.1449,
+   "gini_actual": 0.7396,
+   "gini_benchmark": 0.2832,
+   "excess_gini_share": 0.6171,
+   "duration_quintile": 4,
+   "median_duration_s": 128.3
+  },
+  {
+   "n_videos": 1407,
+   "n_creators": 1249,
+   "AR10": 4.46,
+   "top10_share": 0.6468,
+   "bench10_share": 0.145,
+   "gini_actual": 0.7688,
+   "gini_benchmark": 0.2818,
+   "excess_gini_share": 0.6334,
+   "duration_quintile": 5,
+   "median_duration_s": 236.0
+  }
+ ],
+ "duration_AR10_range": [
+  3.77,
+  4.46
+ ]
+}

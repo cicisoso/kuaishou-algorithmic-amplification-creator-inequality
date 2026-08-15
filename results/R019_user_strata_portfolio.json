@@ -1,0 +1,42 @@
+{
+ "design": "appeal re-estimated separately from top-decile-activity users vs the remaining 90% (min 20 random impressions per video per stratum); portfolio incidence: creator benchmark shortfall by portfolio size",
+ "heavy_user_share_of_impressions": 0.4362,
+ "n_videos_both_strata": 7260,
+ "appeal_cross_strata_spearman": 0.7699,
+ "portfolio_incidence": [
+  {
+   "bin": "1 video",
+   "n_creators": 5445,
+   "share_below_benchmark": 0.7636,
+   "median_ratio_actual_to_benchmark": 0.2905,
+   "share_of_actual_exposure": 0.7889,
+   "share_of_benchmark": 0.7523
+  },
+  {
+   "bin": "2-4 videos",
+   "n_creators": 789,
+   "share_below_benchmark": 0.7744,
+   "median_ratio_actual_to_benchmark": 0.303,
+   "share_of_actual_exposure": 0.2016,
+   "share_of_benchmark": 0.2322
+  },
+  {
+   "bin": "5+ videos",
+   "n_creators": 17,
+   "share_below_benchmark": 0.7647,
+   "median_ratio_actual_to_benchmark": 0.7908,
+   "share_of_actual_exposure": 0.0096,
+   "share_of_benchmark": 0.0155
+  }
+ ],
+ "single_video_creators_audit": {
+  "n_videos": 5445,
+  "n_creators": 5445,
+  "AR10": 4.472,
+  "top10_share": 0.6135,
+  "bench10_share": 0.1372,
+  "gini_actual": 0.7514,
+  "gini_benchmark": 0.2507,
+  "excess_gini_share": 0.6663
+ }
+}
